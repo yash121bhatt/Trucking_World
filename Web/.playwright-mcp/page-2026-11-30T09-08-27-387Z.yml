@@ -1,0 +1,65 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - link "W WTFC" [ref=e6] [cursor=pointer]:
+        - /url: /en
+        - generic [ref=e7]: W
+        - text: WTFC
+      - navigation [ref=e8]:
+        - link "Home" [ref=e9] [cursor=pointer]:
+          - /url: /en/
+        - link "About" [ref=e10] [cursor=pointer]:
+          - /url: /en/about
+        - link "Events" [ref=e11] [cursor=pointer]:
+          - /url: /en/events
+        - link "Career Board" [ref=e12] [cursor=pointer]:
+          - /url: /en/careers
+        - link "Impact" [ref=e13] [cursor=pointer]:
+          - /url: /en/impact
+        - link "Contact" [ref=e14] [cursor=pointer]:
+          - /url: /en/contact
+      - generic [ref=e15]:
+        - link "FR" [ref=e16] [cursor=pointer]:
+          - /url: /fr/
+        - link "Login" [ref=e20] [cursor=pointer]:
+          - /url: /en/login
+  - main [ref=e21]
+  - contentinfo [ref=e23]:
+    - generic [ref=e24]:
+      - generic [ref=e25]:
+        - generic [ref=e26]: WTFC
+        - paragraph [ref=e27]: Women's Trucking Federation of Canada
+      - generic [ref=e28]:
+        - generic [ref=e29]: Explore
+        - list [ref=e30]:
+          - listitem [ref=e31]:
+            - link "About" [ref=e32] [cursor=pointer]:
+              - /url: /en/about
+          - listitem [ref=e33]:
+            - link "Events" [ref=e34] [cursor=pointer]:
+              - /url: /en/events
+          - listitem [ref=e35]:
+            - link "Careers" [ref=e36] [cursor=pointer]:
+              - /url: /en/careers
+          - listitem [ref=e37]:
+            - link "Impact" [ref=e38] [cursor=pointer]:
+              - /url: /en/impact
+      - generic [ref=e39]:
+        - generic [ref=e40]: Get involved
+        - list [ref=e41]:
+          - listitem [ref=e42]:
+            - link "Join" [ref=e43] [cursor=pointer]:
+              - /url: /en/join
+          - listitem [ref=e44]:
+            - link "Sponsorship" [ref=e45] [cursor=pointer]:
+              - /url: /en/sponsorship
+          - listitem [ref=e46]:
+            - link "Newsletter" [ref=e47] [cursor=pointer]:
+              - /url: /en/newsletter
+          - listitem [ref=e48]:
+            - link "Contact" [ref=e49] [cursor=pointer]:
+              - /url: /en/contact
+      - generic [ref=e50]:
+        - generic [ref=e51]: Contact
+        - paragraph [ref=e52]: inquiries@wtfc.ca
+        - paragraph [ref=e53]: © 2026 WTFC
